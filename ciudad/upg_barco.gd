@@ -5,7 +5,7 @@ var upgrades = Global.skilltree
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	fish_counter.text = str(Global.total_mullu)
+	fish_counter.text = str(Global.total_fish)
 	var children = self.get_children()
 	for child in children:
 		if child.name not in upgrades:

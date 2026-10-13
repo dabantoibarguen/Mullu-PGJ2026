@@ -32,6 +32,7 @@ offset_left = 188.0
 offset_top = 37.0
 offset_right = 348.0
 offset_bottom = 104.0
+scale = Vector2(0.966391, 0.94486356)
 theme_override_font_sizes/font_size = 48
 text = "Shi"
 horizontal_alignment = 1
@@ -40,10 +41,11 @@ vertical_alignment = 1
 [node name="Tac" type="Label" parent="." unique_id=1886499017]
 custom_minimum_size = Vector2(160, 60)
 layout_mode = 0
-offset_left = 460.0
+offset_left = 428.0
 offset_top = 34.0
-offset_right = 726.0
+offset_right = 694.0
 offset_bottom = 101.0
+scale = Vector2(0.966391, 0.94486356)
 theme_override_font_sizes/font_size = 48
 text = "Tacaynamo"
 horizontal_alignment = 1
@@ -52,10 +54,11 @@ vertical_alignment = 1
 [node name="Pel" type="Label" parent="." unique_id=234547607]
 custom_minimum_size = Vector2(160, 60)
 layout_mode = 0
-offset_left = 820.0
+offset_left = 756.0
 offset_top = 39.0
-offset_right = 1015.0
+offset_right = 951.0
 offset_bottom = 106.0
+scale = Vector2(0.966391, 0.94486356)
 theme_override_font_sizes/font_size = 48
 text = "Pelícano"
 horizontal_alignment = 1
@@ -67,7 +70,7 @@ offset_left = 188.5
 offset_top = 120.0
 offset_right = 320.5
 offset_bottom = 168.0
-scale = Vector2(1.3038232, 1.2490723)
+scale = Vector2(1.2600031, 1.180203)
 theme_override_styles/disabled = SubResource("StyleBoxFlat_id60v")
 
 [node name="Label" type="Label" parent="Sacred Sea" unique_id=1305200361]
@@ -88,7 +91,7 @@ offset_left = 188.5
 offset_top = 400.0
 offset_right = 320.5
 offset_bottom = 448.0
-scale = Vector2(1.3038232, 1.2490723)
+scale = Vector2(1.2600031, 1.180203)
 theme_override_styles/disabled = SubResource("StyleBoxFlat_smjbo")
 
 [node name="Label" type="Label" parent="Night Vision" unique_id=187630099]
@@ -105,11 +108,11 @@ autowrap_mode = 2
 
 [node name="Second Wind" type="Button" parent="." unique_id=2056458639]
 layout_mode = 0
-offset_left = 502.0
+offset_left = 470.00003
 offset_top = 120.0
-offset_right = 634.0
+offset_right = 602.0
 offset_bottom = 168.0
-scale = Vector2(1.3038232, 1.2490723)
+scale = Vector2(1.2600031, 1.180203)
 theme_override_styles/disabled = SubResource("StyleBoxFlat_smjbo")
 
 [node name="Label" type="Label" parent="Second Wind" unique_id=1302118099]
@@ -126,11 +129,11 @@ autowrap_mode = 2
 
 [node name="Vigor" type="Button" parent="." unique_id=425116258]
 layout_mode = 0
-offset_left = 502.0
+offset_left = 470.00003
 offset_top = 400.0
-offset_right = 634.0
+offset_right = 602.0
 offset_bottom = 448.0
-scale = Vector2(1.3038232, 1.2490723)
+scale = Vector2(1.2600031, 1.180203)
 theme_override_styles/disabled = SubResource("StyleBoxFlat_smjbo")
 
 [node name="Label" type="Label" parent="Vigor" unique_id=572595678]
@@ -147,11 +150,11 @@ autowrap_mode = 2
 
 [node name="Pico" type="Button" parent="." unique_id=862244987]
 layout_mode = 0
-offset_left = 829.5
+offset_left = 765.49976
 offset_top = 120.0
-offset_right = 961.5
+offset_right = 897.49976
 offset_bottom = 168.0
-scale = Vector2(1.3038232, 1.2490723)
+scale = Vector2(1.2600031, 1.180203)
 theme_override_styles/disabled = SubResource("StyleBoxFlat_smjbo")
 
 [node name="Label" type="Label" parent="Pico" unique_id=1444262762]
@@ -168,11 +171,11 @@ autowrap_mode = 2
 
 [node name="Nado" type="Button" parent="." unique_id=1938558611]
 layout_mode = 0
-offset_left = 829.5
+offset_left = 765.49976
 offset_top = 400.0
-offset_right = 961.5
+offset_right = 897.49976
 offset_bottom = 448.0
-scale = Vector2(1.3038232, 1.2490723)
+scale = Vector2(1.2600031, 1.180203)
 theme_override_styles/disabled = SubResource("StyleBoxFlat_smjbo")
 
 [node name="Label" type="Label" parent="Nado" unique_id=1916819651]
@@ -189,10 +192,11 @@ autowrap_mode = 3
 
 [node name="Exit" type="Button" parent="." unique_id=1377109336]
 layout_mode = 0
-offset_left = 1113.0
+offset_left = 1049.0
 offset_top = 31.0
-offset_right = 1188.0
+offset_right = 1124.0
 offset_bottom = 79.0
+scale = Vector2(0.966391, 0.94486356)
 theme_override_styles/disabled = SubResource("StyleBoxFlat_smjbo")
 text = "SALIR"
 

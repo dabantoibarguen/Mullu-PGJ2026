@@ -128,27 +128,27 @@ autowrap_mode = 3
 
 [node name="Exit" type="Button" parent="." unique_id=1377109336]
 layout_mode = 0
-offset_left = 1113.0
+offset_left = 1017.0
 offset_top = 31.0
-offset_right = 1188.0
+offset_right = 1092.0
 offset_bottom = 79.0
 theme_override_styles/disabled = SubResource("StyleBoxFlat_smjbo")
 text = "SALIR"
 
 [node name="CounterPescados" type="TextureRect" parent="." unique_id=1264897241]
 layout_mode = 0
-offset_left = 32.0
+offset_left = 22.000002
 offset_top = 24.0
-offset_right = 75.007996
+offset_right = 78.448
 offset_bottom = 45.0
 scale = Vector2(2.9761906, 3.1666667)
 texture = ExtResource("2_md55t")
 
 [node name="Label" type="Label" parent="CounterPescados" unique_id=1007701214]
 layout_mode = 0
-offset_left = 18.815998
+offset_left = 26.544003
 offset_top = 0.9473696
-offset_right = 41.816
+offset_right = 54.544003
 offset_bottom = 20.947369
 theme_override_font_sizes/font_size = 12
 horizontal_alignment = 1
