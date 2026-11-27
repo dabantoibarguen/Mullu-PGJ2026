@@ -9,6 +9,8 @@ var indicador_pesca = preload("res://pesca/indicadores_pesca.tscn")
 @onready var fish_line = %Line
 @onready var fish_pic = %Silhouette
 @onready var spawner = $Spawn
+@onready var nav = get_tree().current_scene
+
 signal resultado_pesca(pescado)
 
 
@@ -19,8 +21,8 @@ var pescados = 0:
 		pescados = p
 		$PescaoL.text = str(p)
 
-var fish_name
-var fish_size_percentage
+var fish_name = "anchoveta"
+var fish_size_percentage = 0
 var puntos
 var max_catch = 6
 
@@ -66,23 +68,35 @@ var triangle_cumulative_weights = []
 var total_area = 0.0
 
 func _ready() -> void:
+	rand_fish()
+	
+	durLabel.text = str(durabilidad)
+	
+	#print(freq)
+	#print(min_time)
+	triangulate_fish_area()
+
+func rand_fish():
+	var fish_info = nav.randomize_fish()
+	fish_name = fish_info[0]
+	fish_size_percentage = fish_info[1]
+	
 	fish_pic.texture = load(fish_imgs[fish_name])
+	# max_catch -= fish_data[4] # Deprecated
+	
 	var fish_data = Global.fish_dictionary[fish_name]
-	max_catch -= fish_data[4]
 	if !fish_data[-1]:
 		fish_pic.self_modulate = Color(0, 0, 0, 1)
 	else:
 		fish_pic.self_modulate = Color(1, 1, 1, 1)
 	var size_float = float(fish_size_percentage)/100
+	
 	puntos = lerp(fish_data[6], fish_data[7], size_float)
-	durLabel.text = str(durabilidad)
+	
 	var diff_r = difficulty_ranges[fish_data[4]]
 	var x = lerp(diff_r[0], diff_r[1], size_float)
 	freq = 2 - x
 	min_time = 5 + 6*x
-	#print(freq)
-	#print(min_time)
-	triangulate_fish_area()
 
 func update_fishing_line(p_start: Vector2, p_end: Vector2, sag_amount: float = 50.0):
 	var curve = Curve2D.new()
@@ -141,6 +155,7 @@ func end_fishing(score):
 		salir()
 	caught_indicator.queue_free()
 	anzuelo.speed = 400
+	rand_fish() # Generate a new fish
 	
 
 func _on_spawn_timeout() -> void:

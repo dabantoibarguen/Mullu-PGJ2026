@@ -209,26 +209,23 @@ func end_game(victory):
 func _physics_process(delta: float) -> void:
 	if integrity <= 0:
 		return
-	
-	var mouse_pos = get_global_mouse_position()
+		
 	if selected and Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
 		global_position = get_global_mouse_position()
+	else:	
+		var rotation_dir = Input.get_axis("ui_left", "ui_right")
+		global_rotation += rotation_dir * rotation_speed * delta
 		
+		# Forwards or backwards
+		if Input.is_action_pressed("ui_up"):
+			velocity = Vector2.UP.rotated(rotation) * move_speed * delta
+		elif Input.is_action_pressed("ui_down"):
+			velocity = Vector2.DOWN.rotated(rotation) * move_speed * delta
+		else:
+			velocity = Vector2.ZERO
+		# Left and right inputs
 	
-	# Left and right inputs
-	var rotation_dir = Input.get_axis("ui_left", "ui_right")
-	global_rotation += rotation_dir * rotation_speed * delta
-	
-	# Forwards or backwards
-	if Input.is_action_pressed("ui_up"):
-		velocity = Vector2.UP.rotated(rotation) * move_speed * delta
-	elif Input.is_action_pressed("ui_down"):
-		velocity = Vector2.DOWN.rotated(rotation) * move_speed * delta
-	else:
-		velocity = Vector2.ZERO
-	
-
-	move_and_collide(velocity)
+		move_and_collide(velocity)
 	
 	# Keep the tracer and integrity detection going
 	var closest_point = Geometry2D.get_closest_point_to_segment(global_position, seg_start, seg_end)

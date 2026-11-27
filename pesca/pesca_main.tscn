@@ -86,7 +86,7 @@ unique_name_in_owner = true
 position = Vector2(19, 623)
 scale = Vector2(500, 500)
 color = Color(1, 0, 1, 0)
-polygon = PackedVector2Array(0.02181308, -0.1992712, 0.019943919, -1.0740376, 0.33209345, -1.0740376, 0.33209345, -1.2030095, 1.7713459, -1.2011404, 1.7694767, -1.0815141, 2.0741496, -1.0815141, 2.0704112, -0.09459829, 1.277888, -0.09459829, 1.1283551, -0.5880562, 0.90405613, -0.5880562, 0.73957014, -0.09459829, 0.33583176, -0.09459829, 0.33583176, -0.1992712)
+polygon = PackedVector2Array(0.02368224, -0.22917771, 0.019943919, -1.0740376, 0.33583176, -1.0740376, 0.33583176, -1.2011404, 1.7713459, -1.2011404, 1.7694767, -1.0815141, 2.0741496, -1.0815141, 2.0704112, -0.09459829, 1.277888, -0.09459829, 1.1283551, -0.5880562, 0.90405613, -0.5880562, 0.73957014, -0.09459829, 0.33583176, -0.09459829, 0.33583176, -0.22917771)
 
 [node name="Spawn" type="Timer" parent="." unique_id=1916346328]
 wait_time = 1.25
@@ -112,9 +112,9 @@ unique_name_in_owner = true
 custom_maximum_size = Vector2(800, 600)
 layout_mode = 0
 offset_left = 422.95325
-offset_top = 724.3364
+offset_top = 698.16815
 offset_right = 1152.2025
-offset_bottom = 1224.3364
+offset_bottom = 1198.1682
 scale = Vector2(0.7, 0.772)
 stretch_mode = 3
 
@@ -201,18 +201,18 @@ text = "0"
 [node name="Pescao" type="TextureRect" parent="." unique_id=1729894991]
 material = SubResource("ShaderMaterial_6csc7")
 offset_left = 32.0
-offset_top = 540.0
+offset_top = 517.56995
 offset_right = 74.0
-offset_bottom = 562.0
+offset_bottom = 539.56995
 scale = Vector2(3.4632041, 2.2394621)
 texture = ExtResource("14_of46u")
 
 [node name="PescaoL" type="Label" parent="." unique_id=2031661238]
 custom_minimum_size = Vector2(30, 0)
 offset_left = 97.19626
-offset_top = 543.7384
+offset_top = 521.30853
 offset_right = 141.19626
-offset_bottom = 571.7492
+offset_bottom = 549.31934
 rotation = -5.5997105e-05
 scale = Vector2(1.688129, 1.4749321)
 theme_override_colors/font_color = Color(0.92941177, 0.85490197, 0.84313726, 1)

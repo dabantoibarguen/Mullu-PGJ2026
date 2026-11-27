@@ -266,17 +266,17 @@ text = "Hazle click al mullu"
 [node name="Mullus" type="TextureRect" parent="CanvasLayer" unique_id=1903411827]
 material = SubResource("ShaderMaterial_2r1o2")
 offset_left = 32.0
-offset_top = 577.0
+offset_top = 553.0
 offset_right = 74.00003
-offset_bottom = 599.0
+offset_bottom = 575.0
 scale = Vector2(2.941953, 2.3058167)
 texture = ExtResource("12_t4fwk")
 
 [node name="MulluL" type="Label" parent="CanvasLayer" unique_id=1747193160]
 offset_left = 91.0
-offset_top = 580.5454
+offset_top = 556.5455
 offset_right = 124.0
-offset_bottom = 608.5454
+offset_bottom = 584.5455
 rotation = -5.5997105e-05
 scale = Vector2(1.688129, 1.4749321)
 theme_override_colors/font_color = Color(0.92941177, 0.85490197, 0.84313726, 1)

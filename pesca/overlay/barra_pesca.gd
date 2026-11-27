@@ -13,7 +13,7 @@ var lowest_point = position.y + size.y
 var highest_point = position.y
 var half
 
-var grav = 2.5
+var grav = 2.8
 var green_time = 1
 var game_time = 17
 var minimum_time = 4

@@ -127,11 +127,13 @@ func close_window():
 	elif mode == "Game Over":
 		get_parent().queue_free()
 		get_tree().reload_current_scene()
-	elif Global.tutorial:		
+	elif Global.tutorial:
 		block.visible = false
 		get_parent().queue_free()
 		Global.tutorial_index += 1
-		print(Global.tutorial_index)
+		#print(Global.tutorial_index)
+		if Global.tutorial_index >= 7:
+			Global.tutorial = false		
 	
 func _on_continue_pressed() -> void:
 	close_window()

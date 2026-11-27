@@ -295,7 +295,7 @@ func navegar():
 		navMenu.buceoBtn.disabled = false
 		
 
-func pescar(fish_info):
+func pescar():
 	if nav.energy < 4 or move_action or (Global.tutorial and Global.tutorial_index in [2, 4, 5]):
 		return
 	if (boat.cur_coords in nav.fished_tiles):
@@ -306,8 +306,8 @@ func pescar(fish_info):
 	nav.energy -= 4
 	var pesca = pesca_game.instantiate()
 	pause_nav()
-	pesca.fish_name = fish_info[0]
-	pesca.fish_size_percentage = fish_info[1]
+	# pesca.fish_name = fish_info[0]
+	# pesca.fish_size_percentage = fish_info[1]
 	pesca.connect("resultado_pesca", add_fish)
 	nav.add_sibling(pesca)
 	check_tutorial()
@@ -351,6 +351,7 @@ func check_tutorial():
 	move_action = false
 	var dialogue = Global.dialogo.instantiate()
 	add_child(dialogue)
+	
 	if Global.tutorial_index == 2:
 		navMenu.navBtn.button_pressed = false
 		navMenu.navBtn.disabled = true
@@ -363,6 +364,7 @@ func check_tutorial():
 	
 	[[], "Instrucciones:\n- Haz clic en el boton \"Pescar\" o presiona la Tecla \"2\" para iniciar el minijuego de pesca. No podrás pescar en una misma casilla hasta que cambie la hora, ni cuando estes en modo de navegación.\n\n	¡Pescar también te costará energía, pero es importante para ayudar a tu pueblo!"]
 	])
+	
 	elif Global.tutorial_index == 3:
 		dialogue.new_text([
   [["Mitso"], "¡Yo me encargo de esto!"],
@@ -373,6 +375,7 @@ func check_tutorial():
 	Cuando tu soga alcance a tu objetivo, empezará un minijuego de precisión.
 	Usa la barra espaciadora para elevar la linea blanca y mantenla en el espacio azul la mayor cantidad de tiempo posible ¡Buena suerte!"]
 	])
+	
 	elif Global.tutorial_index == 4:
 		navMenu.navBtn.disabled = true
 		navMenu.pescaBtn.disabled = true
@@ -389,6 +392,7 @@ func check_tutorial():
 		else:
 			txt.push_front([["Mitso"], "Eso pudo salir mejor."])
 		dialogue.new_text(txt)
+	
 	elif Global.tutorial_index == 5:
 		dialogue.new_text([
   [["Laia"], "¡Es mi turno!"],
@@ -403,12 +407,15 @@ func check_tutorial():
 	Usa las flechas arriba/abajo o las teclas W/S para mover la mano hacia adelante o atrás.
 	¡Si te alejas mucho de la linea se empezará a romper el mullu!"]
 	])
+	
 	elif Global.tutorial_index == 6:
-		Global.tutorial = false
-		remove_child(dialogue)
+		dialogue.new_text([
+  [[], "Felicidades. Ahora sabes lo básico. \n
+	Recuerda que no puedes volver a pescar o bucear en un mismo espacio por un tiempo.\n
+	Como en la vida real, la temperatura, ubicación y hora del día pueden afectar las criaturas disponibles para atrapar.
+	Prueba distintas combinaciones y explora hasta que no puedas más. ¡Buena suerte!"]
+	])
 		navMenu.navBtn.disabled = false
-		navMenu.pescaBtn.disabled = true
-		navMenu.buceoBtn.disabled = false
 			
 func _physics_process(_delta: float) -> void:
 	if (move_action):

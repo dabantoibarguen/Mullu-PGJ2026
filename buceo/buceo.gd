@@ -32,7 +32,7 @@ func _ready() -> void:
 	if Global.tutorial and deep_spawn.size() < 2:
 		deep_spawn.append("Calcifer Regular")
 	#deep_spawn = Global.mullu_dictionary.keys() # FOR TESTING ALL POSSIBLE MULLU
-	print(deep_spawn)
+	#print(deep_spawn)
 	populate_mullu()
 	
 	

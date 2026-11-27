@@ -125,8 +125,8 @@ func menu_nav():
 func menu_psc():
 	# Calcular que tipo de pescado basado en: tile atlas (profundidad), hora, temp, y modificadores
 	profundidad = main.get_profundidad()
-	var fish = randomize_fish()
-	main.pescar(fish)
+	# var fish = randomize_fish() # Back when the same fish showed up everywhere
+	main.pescar()
 
 func menu_bco():
 	# Calcular que tipo de mullu basado en: tile atlas (profundidad), hora, temp, roca in neighbors?
@@ -134,9 +134,8 @@ func menu_bco():
 	var rand_mullu = randomize_mullu()
 	main.bucear(rand_mullu)
 
-
 # ------ randomizing functions for pesca/buceo -------
-func randomize_fish():
+func randomize_fish():	
 	var possible_fish = {}
 	var total_odds = 0
 	var the_fish = ""

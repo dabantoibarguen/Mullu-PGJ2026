@@ -49,9 +49,9 @@ theme_override_font_sizes/font_size = 32
 [node name="Actual" type="Label" parent="BarraPesca" unique_id=67457556]
 layout_mode = 0
 offset_left = 72.0
-offset_top = 80.0
+offset_top = 168.0
 offset_right = 112.0
-offset_bottom = 168.0
+offset_bottom = 256.0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 64
