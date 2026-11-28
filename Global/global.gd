@@ -1,9 +1,9 @@
 extends Node
 
-var dialogo = preload("res://Global/Dialogo/dialogo.tscn")
+var dialogo = preload("res://Dialogo/dialogo.tscn")
 var navegar_scn = preload("res://navegacion/navegacion.tscn")
 
-var tutorial = true
+var tutorial = false
 var tutorial_index = 0:
 	set(i):
 		tutorial_index = i

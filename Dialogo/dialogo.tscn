@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bktr4p6i84au0"]
 
-[ext_resource type="Script" uid="uid://w5cbcvno2fi1" path="res://Global/Dialogo/dialogo.gd" id="1_7648e"]
-[ext_resource type="Script" uid="uid://bqk518q7jt2hl" path="res://Global/Dialogo/blocker.gd" id="1_kkome"]
-[ext_resource type="Script" uid="uid://bg7qp2i7yiog2" path="res://Global/Dialogo/dialogue-control.gd" id="1_s555q"]
+[ext_resource type="Script" uid="uid://w5cbcvno2fi1" path="res://Dialogo/dialogo.gd" id="1_7648e"]
+[ext_resource type="Script" uid="uid://bqk518q7jt2hl" path="res://Dialogo/blocker.gd" id="1_kkome"]
+[ext_resource type="Script" uid="uid://bg7qp2i7yiog2" path="res://Dialogo/dialogue-control.gd" id="1_s555q"]
 [ext_resource type="Texture2D" uid="uid://dkualxx0w5b5t" path="res://title_screen/assets/abuelo.png" id="2_kkome"]
 [ext_resource type="Texture2D" uid="uid://dr6jn1jq2u618" path="res://title_screen/assets/niña4.png" id="3_s555q"]
 [ext_resource type="Texture2D" uid="uid://bl7ycu8ehgwjx" path="res://title_screen/assets/niño.png" id="4_cmdfd"]

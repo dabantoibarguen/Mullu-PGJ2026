@@ -110,9 +110,9 @@ autowrap_mode = 2
 
 [node name="Volver" type="Button" parent="." unique_id=1802885235]
 z_index = 4
-offset_left = 848.18207
+offset_left = 712.72723
 offset_top = 5.4545455
-offset_right = 1020.1822
+offset_right = 1020.18225
 offset_bottom = 55.454514
 theme_override_colors/font_color = Color(0.93333334, 0.85882354, 0.8509804, 1)
 theme_override_font_sizes/font_size = 20
@@ -123,22 +123,6 @@ theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_asrx5")
 toggle_mode = true
 text = "Volver al pueblo"
 
-[node name="Controles" type="Button" parent="." unique_id=1066569691]
-z_index = 4
-offset_left = 687.273
-offset_top = 5.4545455
-offset_right = 817.273
-offset_bottom = 55.454544
-tooltip_text = "Presiona \"Escape\""
-theme_override_colors/font_color = Color(0.93333334, 0.85882354, 0.8509804, 1)
-theme_override_font_sizes/font_size = 20
-theme_override_styles/normal = SubResource("StyleBoxFlat_in4ql")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_0lkfs")
-theme_override_styles/hover = SubResource("StyleBoxFlat_gv1x1")
-theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_asrx5")
-toggle_mode = true
-text = "Controles"
-
 [node name="TopBar" type="ColorRect" parent="." unique_id=1925910099]
 offset_right = 1054.5454
 offset_bottom = 60.0
@@ -147,18 +131,18 @@ color = Color(0.28235295, 0.2784314, 0.2901961, 0.6)
 
 [node name="Pescao" type="TextureRect" parent="." unique_id=447390552]
 material = SubResource("ShaderMaterial_8mrxu")
-offset_left = 309.09094
-offset_top = 5.454545
-offset_right = 351.09094
-offset_bottom = 27.454544
+offset_left = 320.00006
+offset_top = 5.454546
+offset_right = 366.20004
+offset_bottom = 27.454546
 scale = Vector2(3.4632041, 2.2394621)
 texture = ExtResource("3_asrx5")
 
 [node name="PescaoL" type="Label" parent="." unique_id=126054377]
 custom_minimum_size = Vector2(30, 0)
-offset_left = 377.27277
-offset_top = 8.454542
-offset_right = 420.85126
+offset_left = 399.09085
+offset_top = 8.454541
+offset_right = 442.66934
 offset_bottom = 36.465363
 rotation = -5.5997105e-05
 scale = Vector2(1.688129, 1.4749321)
@@ -172,18 +156,18 @@ vertical_alignment = 1
 
 [node name="Mullus" type="TextureRect" parent="." unique_id=778485603]
 material = SubResource("ShaderMaterial_8mrxu")
-offset_left = 508.18137
+offset_left = 523.63635
 offset_top = 5.454546
-offset_right = 550.1814
+offset_right = 571.63635
 offset_bottom = 27.454546
 scale = Vector2(2.941953, 2.3058167)
 texture = ExtResource("4_0lkfs")
 
 [node name="MulluL" type="Label" parent="." unique_id=875346452]
-offset_left = 568.1824
-offset_top = 7.999998
-offset_right = 601.1824
-offset_bottom = 36.000008
+offset_left = 596.3637
+offset_top = 7.2727275
+offset_right = 629.3637
+offset_bottom = 35.272736
 rotation = -5.5997105e-05
 scale = Vector2(1.688129, 1.4749321)
 theme_override_colors/font_color = Color(0.92941177, 0.85490197, 0.84313726, 1)
@@ -195,9 +179,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Energia" type="TextureRect" parent="." unique_id=1145415029]
-offset_left = 143.63663
+offset_left = 160.9094
 offset_top = 5.0
-offset_right = 185.63663
+offset_right = 205.8216
 offset_bottom = 27.0
 scale = Vector2(2.6111493, 2.191529)
 texture = ExtResource("7_l84c0")
@@ -206,9 +190,9 @@ expand_mode = 1
 [node name="EnergyL" type="Label" parent="." unique_id=487684872]
 z_index = 2
 custom_minimum_size = Vector2(35, 0)
-offset_left = 188.18181
-offset_top = 7.9999995
-offset_right = 223.18185
+offset_left = 208.18182
+offset_top = 8.0
+offset_right = 243.18187
 offset_bottom = 36.000004
 rotation = -0.00016798022
 scale = Vector2(1.6881286, 1.4749321)
@@ -221,9 +205,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Temp" type="TextureRect" parent="." unique_id=561308685]
-offset_left = 17.272726
-offset_top = -5.4545465
-offset_right = 508.6208
+offset_left = 24.545454
+offset_top = -5.454546
+offset_right = 515.8935
 offset_bottom = 340.38803
 scale = Vector2(0.20722221, 0.19977558)
 tooltip_text = "Temperatura: Temperado"
@@ -233,4 +217,3 @@ texture = ExtResource("2_8mrxu")
 [connection signal="pressed" from="Psc" to="." method="_on_psc_pressed"]
 [connection signal="pressed" from="Bco" to="." method="_on_bco_pressed"]
 [connection signal="pressed" from="Volver" to="." method="_on_volver_pressed"]
-[connection signal="pressed" from="Controles" to="." method="_on_controles_pressed"]
