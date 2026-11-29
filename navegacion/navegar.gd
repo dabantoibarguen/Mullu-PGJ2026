@@ -164,6 +164,8 @@ func _unhandled_input(ev: InputEvent) -> void:
 			display_summary()
 		if ev.keycode == KEY_TAB:
 			display_controls()
+		if ev.keycode == KEY_Q:
+			Quests.randomize_quests()
 
 func end_navigation():
 	move_action = false
