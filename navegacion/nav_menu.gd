@@ -44,3 +44,10 @@ func _on_volver_pressed() -> void:
 
 func _on_controles_pressed() -> void:
 	get_tree().current_scene.main.display_controls()
+
+
+func _on_quests_mouse_entered() -> void:
+	$Quests.custom_maximum_size = Vector2(-1, 9999)
+
+func _on_quests_mouse_exited() -> void:
+	$Quests.custom_maximum_size = Vector2(-1, 50)

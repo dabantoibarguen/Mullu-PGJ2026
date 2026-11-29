@@ -57,10 +57,18 @@ corner_radius_bottom_left = 1
 shader = ExtResource("1_xufwd")
 shader_parameter/outline_color = Color(0, 0, 0, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l84c0"]
+
 [node name="NavMenu" type="CanvasLayer" unique_id=703825542]
 scale = Vector2(1.1, 1.1)
 transform = Transform2D(1.1, 0, 0, 1.1, 0, 0)
 script = ExtResource("1_0lkfs")
+
+[node name="TopBar" type="ColorRect" parent="." unique_id=1925910099]
+offset_right = 1054.5454
+offset_bottom = 60.0
+mouse_filter = 2
+color = Color(0.28235295, 0.2784314, 0.2901961, 0.6)
 
 [node name="Nav" type="Button" parent="." unique_id=715979576]
 offset_left = 199.09088
@@ -108,34 +116,12 @@ theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_0lkfs")
 text = "Bucear"
 autowrap_mode = 2
 
-[node name="Volver" type="Button" parent="." unique_id=1802885235]
-z_index = 4
-offset_left = 712.72723
-offset_top = 5.4545455
-offset_right = 1020.18225
-offset_bottom = 55.454514
-theme_override_colors/font_color = Color(0.93333334, 0.85882354, 0.8509804, 1)
-theme_override_font_sizes/font_size = 20
-theme_override_styles/normal = SubResource("StyleBoxFlat_in4ql")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_0lkfs")
-theme_override_styles/hover = SubResource("StyleBoxFlat_gv1x1")
-theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_asrx5")
-toggle_mode = true
-text = "Volver al pueblo"
-
-[node name="TopBar" type="ColorRect" parent="." unique_id=1925910099]
-offset_right = 1054.5454
-offset_bottom = 60.0
-mouse_filter = 2
-color = Color(0.28235295, 0.2784314, 0.2901961, 0.6)
-
 [node name="Pescao" type="TextureRect" parent="." unique_id=447390552]
 material = SubResource("ShaderMaterial_8mrxu")
-offset_left = 320.00006
-offset_top = 5.454546
-offset_right = 366.20004
-offset_bottom = 27.454546
-scale = Vector2(3.4632041, 2.2394621)
+offset_left = 323.63635
+offset_top = 5.4545455
+offset_right = 478.63635
+offset_bottom = 55.454544
 texture = ExtResource("3_asrx5")
 
 [node name="PescaoL" type="Label" parent="." unique_id=126054377]
@@ -150,17 +136,16 @@ theme_override_colors/font_color = Color(0.92941177, 0.85490197, 0.84313726, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 1
 theme_override_font_sizes/font_size = 18
-text = "0"
+text = "9999"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Mullus" type="TextureRect" parent="." unique_id=778485603]
 material = SubResource("ShaderMaterial_8mrxu")
-offset_left = 523.63635
-offset_top = 5.454546
-offset_right = 571.63635
-offset_bottom = 27.454546
-scale = Vector2(2.941953, 2.3058167)
+offset_left = 532.72723
+offset_top = 4.545455
+offset_right = 662.72723
+offset_bottom = 54.545456
 texture = ExtResource("4_0lkfs")
 
 [node name="MulluL" type="Label" parent="." unique_id=875346452]
@@ -174,16 +159,15 @@ theme_override_colors/font_color = Color(0.92941177, 0.85490197, 0.84313726, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 1
 theme_override_font_sizes/font_size = 18
-text = "0"
+text = "999"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Energia" type="TextureRect" parent="." unique_id=1145415029]
-offset_left = 160.9094
-offset_top = 5.0
-offset_right = 205.8216
-offset_bottom = 27.0
-scale = Vector2(2.6111493, 2.191529)
+offset_left = 152.7273
+offset_top = 5.4545455
+offset_right = 282.72726
+offset_bottom = 55.454544
 texture = ExtResource("7_l84c0")
 expand_mode = 1
 
@@ -213,7 +197,104 @@ scale = Vector2(0.20722221, 0.19977558)
 tooltip_text = "Temperatura: Temperado"
 texture = ExtResource("2_8mrxu")
 
+[node name="Quests" type="VBoxContainer" parent="." unique_id=1373175329]
+custom_maximum_size = Vector2(-1, 50)
+offset_left = 707.27295
+offset_top = 5.454545
+offset_right = 1047.273
+offset_bottom = 55.454544
+theme_override_constants/separation = 25
+
+[node name="Mision 1" type="Label" parent="Quests" unique_id=1020345168]
+custom_minimum_size = Vector2(0, 50)
+clip_contents = true
+layout_mode = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="Quests/Mision 1" unique_id=664867820]
+layout_mode = 0
+offset_left = 114.54523
+offset_top = 9.090909
+offset_right = 314.54523
+offset_bottom = 36.090908
+theme_override_styles/fill = SubResource("StyleBoxFlat_l84c0")
+step = 1.0
+value = 50.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="Quests/Mision 1" unique_id=824572868]
+custom_maximum_size = Vector2(130, -1)
+layout_mode = 0
+theme_override_font_sizes/font_size = 32
+text = "Test 1"
+
+[node name="Mision 2" type="Label" parent="Quests" unique_id=1377529509]
+custom_minimum_size = Vector2(0, 50)
+clip_contents = true
+layout_mode = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="Quests/Mision 2" unique_id=1501961729]
+layout_mode = 0
+offset_left = 114.54523
+offset_top = 9.090909
+offset_right = 314.54523
+offset_bottom = 36.090908
+theme_override_styles/fill = SubResource("StyleBoxFlat_l84c0")
+step = 1.0
+value = 50.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="Quests/Mision 2" unique_id=1801146270]
+custom_maximum_size = Vector2(130, -1)
+layout_mode = 0
+theme_override_font_sizes/font_size = 32
+text = "Test 1"
+
+[node name="Mision 3" type="Label" parent="Quests" unique_id=1963204545]
+custom_minimum_size = Vector2(0, 50)
+clip_contents = true
+layout_mode = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="Quests/Mision 3" unique_id=350956589]
+layout_mode = 0
+offset_left = 114.54523
+offset_top = 9.090909
+offset_right = 314.54523
+offset_bottom = 36.090908
+theme_override_styles/fill = SubResource("StyleBoxFlat_l84c0")
+step = 1.0
+value = 50.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="Quests/Mision 3" unique_id=226422546]
+custom_maximum_size = Vector2(130, -1)
+layout_mode = 0
+theme_override_font_sizes/font_size = 32
+text = "Test 1"
+
+[node name="Mision 4" type="Label" parent="Quests" unique_id=1039340629]
+custom_minimum_size = Vector2(0, 50)
+clip_contents = true
+layout_mode = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="Quests/Mision 4" unique_id=2131707322]
+layout_mode = 0
+offset_left = 114.54523
+offset_top = 9.090909
+offset_right = 314.54523
+offset_bottom = 36.090908
+theme_override_styles/fill = SubResource("StyleBoxFlat_l84c0")
+step = 1.0
+value = 50.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="Quests/Mision 4" unique_id=493114163]
+custom_maximum_size = Vector2(130, -1)
+layout_mode = 0
+theme_override_font_sizes/font_size = 32
+text = "Test 1"
+
 [connection signal="pressed" from="Nav" to="." method="_on_nav_pressed"]
 [connection signal="pressed" from="Psc" to="." method="_on_psc_pressed"]
 [connection signal="pressed" from="Bco" to="." method="_on_bco_pressed"]
-[connection signal="pressed" from="Volver" to="." method="_on_volver_pressed"]
+[connection signal="mouse_entered" from="Quests" to="." method="_on_quests_mouse_entered"]
+[connection signal="mouse_exited" from="Quests" to="." method="_on_quests_mouse_exited"]
