@@ -15,6 +15,7 @@ extends CanvasLayer
 
 func _ready() -> void:
 	Quests.new_quests.connect(update_quest_menu)
+	Quests.quest_progressed.connect(update_progress)
 	
 func _on_nav_pressed() -> void:
 	get_tree().current_scene.menu_nav()
@@ -56,7 +57,7 @@ func _on_cont_mouse_entered() -> void:
 func _on_cont_mouse_exited() -> void:
 	container.custom_maximum_size = Vector2(-1, 50)
 
-func fit_text(label, min_size: int = 8, max_size: int = 32) -> void:
+func fit_text(label, min_size: int = 4, max_size: int = 48) -> void:
 	var font: Font = label.get_theme_font("font")
 	var best: int = min_size
 
@@ -72,16 +73,32 @@ func fit_text(label, min_size: int = 8, max_size: int = 32) -> void:
 
 	label.add_theme_font_size_override("font_size", best)
 
+func update_progress():
+	var quests = Quests.cur_quests.keys()
+	var i = 0
+	for node in questMenu.get_children():
+		var prog_bar = node.get_node("Bar")
+		var cur_val = node.get_node("Current")
+		var quest_info = Quests.cur_quests[quests[i]]
+		prog_bar.value = quest_info[0]
+		cur_val.text = "/".join(quest_info.slice(0, 2)) # Cleaner than concat imo. Splic is exclusive
+		fit_text(cur_val)
+		i += 1
+
 func update_quest_menu():
 	var quests = Quests.cur_quests.keys()
 	var i = 0
-	print(Quests.cur_quests)
 	for node in questMenu.get_children():
 		var txt_label = node.get_node("Name")
 		var prog_bar = node.get_node("Bar")
+		var cur_val = node.get_node("Current")
 		txt_label.text = quests[i]
 		fit_text(txt_label)
 		var quest_info = Quests.cur_quests[quests[i]]
-		prog_bar.value = quest_info[0]
-		prog_bar.max_value = quest_info[1]
+		var min = quest_info[0]
+		var max = quest_info[1]
+		prog_bar.value = min
+		prog_bar.max_value = max
+		cur_val.text = "/".join([min, max])
+		fit_text(cur_val)
 		i += 1

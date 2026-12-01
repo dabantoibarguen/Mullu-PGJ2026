@@ -12,7 +12,10 @@ extends Node2D
 @onready var bgm = $BGM_Nav
 @onready var sfx = $Sea_Effects
 
-var pescado = 0
+var pescado = 0:
+	set(p):
+		pescado = p
+		Quests.progress_quest("Cuota", p, "update")
 var mullu = 0
 
 var fished_tiles = []
@@ -36,6 +39,8 @@ var energy = max_energy:
 			cambio_tarde()
 
 func _ready() -> void:
+	Quests.randomize_quests()
+	
 	var nav_stream = load("res://navegacion/assets/Boat (Day).mp3")
 	if nav_stream:
 		bgm.stream = nav_stream
@@ -45,6 +50,8 @@ func _ready() -> void:
 		energy = max_energy
 	var tween = create_tween()
 	tween.tween_property($BGM_Nav, "volume_db", 0.0, 0.5)
+	
+	
 	if Global.tutorial:
 		var dialogue = Global.dialogo.instantiate()
 		add_child(dialogue)
@@ -56,6 +63,7 @@ func _ready() -> void:
 		menu.navBtn.disabled = false
 		menu.pescaBtn.disabled = true
 		menu.buceoBtn.disabled = true
+		
 	menu.update_energy(energy)
 
 

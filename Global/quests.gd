@@ -4,12 +4,19 @@ var fama = 0
 var tier = 0
 
 signal new_quests()
+signal quest_progressed()
 
 # La fama se define por: 
 # 1. Tier minimo de la quest (rareza)
 # 2. Cantidad de puntos requeridos (Rango 1-5). Valor estatico para true/false
 
 # Puntos son aumentados por cuantos tiers encima estas de su minimo requerido
+const tier_list = {
+	# Tier: [min, max]
+	0: [0, 199],
+	1: [200, 499],
+	2: [500, 999]
+}
 
 const quest_types = {
 	# "nombre": [desc, min, max, req tier, RNG req]
@@ -32,6 +39,18 @@ const quest_types = {
 var cur_quests = {
 	# "nombre": [puntos, puntos total, fama] 
 }
+
+func progress_quest(name, val, mode):
+	# Name of the quest, value obtained, mode is add or update
+	for q_name in cur_quests:
+		if name == q_name:
+			if mode == "update":
+				cur_quests[name][0] = min(val, cur_quests[name][1])
+			if mode == "add":
+				cur_quests[name][0] += val
+				cur_quests[name][0] = min(cur_quests[name][0], cur_quests[name][1])
+		break
+	quest_progressed.emit()
 
 func randomize_quests():
 	cur_quests.clear()

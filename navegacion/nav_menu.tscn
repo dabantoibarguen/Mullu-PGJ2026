@@ -236,6 +236,7 @@ mouse_filter = 2
 theme_override_styles/background = SubResource("StyleBoxFlat_lg5iv")
 theme_override_styles/fill = SubResource("StyleBoxFlat_l84c0")
 step = 1.0
+show_percentage = false
 
 [node name="Name" type="Label" parent="Cont/Quests/Mision 1" unique_id=824572868]
 custom_maximum_size = Vector2(190, -1)
@@ -244,6 +245,18 @@ offset_right = 190.0
 offset_bottom = 45.0
 theme_override_font_sizes/font_size = 32
 text = "Test 1"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Current" type="Label" parent="Cont/Quests/Mision 1" unique_id=1667893811]
+custom_maximum_size = Vector2(190, -1)
+layout_mode = 0
+offset_left = 199.5456
+offset_top = 9.090909
+offset_right = 299.5456
+offset_bottom = 36.090908
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
@@ -262,6 +275,7 @@ mouse_filter = 2
 theme_override_styles/background = SubResource("StyleBoxFlat_lg5iv")
 theme_override_styles/fill = SubResource("StyleBoxFlat_l84c0")
 step = 1.0
+show_percentage = false
 
 [node name="Name" type="Label" parent="Cont/Quests/Mision 2" unique_id=1994451090]
 custom_maximum_size = Vector2(190, -1)
@@ -270,6 +284,18 @@ offset_right = 190.0
 offset_bottom = 45.0
 theme_override_font_sizes/font_size = 32
 text = "Test 1"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Current" type="Label" parent="Cont/Quests/Mision 2" unique_id=376902590]
+custom_maximum_size = Vector2(190, -1)
+layout_mode = 0
+offset_left = 199.5456
+offset_top = 9.090909
+offset_right = 299.5456
+offset_bottom = 36.090908
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
@@ -288,6 +314,7 @@ mouse_filter = 2
 theme_override_styles/background = SubResource("StyleBoxFlat_lg5iv")
 theme_override_styles/fill = SubResource("StyleBoxFlat_l84c0")
 step = 1.0
+show_percentage = false
 
 [node name="Name" type="Label" parent="Cont/Quests/Mision 3" unique_id=2042568681]
 custom_maximum_size = Vector2(190, -1)
@@ -296,6 +323,18 @@ offset_right = 190.0
 offset_bottom = 45.0
 theme_override_font_sizes/font_size = 32
 text = "Test 1"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Current" type="Label" parent="Cont/Quests/Mision 3" unique_id=159402974]
+custom_maximum_size = Vector2(190, -1)
+layout_mode = 0
+offset_left = 199.5456
+offset_top = 9.090909
+offset_right = 299.5456
+offset_bottom = 36.090908
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
@@ -314,6 +353,7 @@ mouse_filter = 2
 theme_override_styles/background = SubResource("StyleBoxFlat_lg5iv")
 theme_override_styles/fill = SubResource("StyleBoxFlat_l84c0")
 step = 1.0
+show_percentage = false
 
 [node name="Name" type="Label" parent="Cont/Quests/Mision 4" unique_id=148411937]
 custom_maximum_size = Vector2(190, -1)
@@ -322,6 +362,18 @@ offset_right = 190.0
 offset_bottom = 45.0
 theme_override_font_sizes/font_size = 32
 text = "Test 1"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Current" type="Label" parent="Cont/Quests/Mision 4" unique_id=1851451366]
+custom_maximum_size = Vector2(190, -1)
+layout_mode = 0
+offset_left = 199.5456
+offset_top = 9.090909
+offset_right = 299.5456
+offset_bottom = 36.090908
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
