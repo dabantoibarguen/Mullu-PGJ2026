@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dcs53n85r1565"
+path="res://.godot/imported/GOOD .mp3-d0291fae8f653dac3a7a2fc8724caf95.mp3str"
+
+[deps]
+
+source_file="res://Pesca2/assets/GOOD .mp3"
+dest_files=["res://.godot/imported/GOOD .mp3-d0291fae8f653dac3a7a2fc8724caf95.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

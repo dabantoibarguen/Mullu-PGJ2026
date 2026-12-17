@@ -1,0 +1,239 @@
+[gd_scene format=3 uid="uid://c6kyic2kheqou"]
+
+[ext_resource type="Texture2D" uid="uid://dkrgdrrmpnye7" path="res://navegacion/bolsa/Qmark.png" id="1_y2od7"]
+[ext_resource type="Texture2D" uid="uid://bl7eiswtllkjn" path="res://Pesca2/assets/mantarraya epica.png" id="2_rdqms"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_daagr"]
+content_margin_left = 32.0
+content_margin_right = 112.0
+bg_color = Color(0.28235295, 0.2784314, 0.2901961, 0.6)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_l16mr"]
+load_path = "res://.godot/imported/anchoveta.png-d82cb40e7c9e4152ec5903c0c2421650.ctex"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlynv"]
+bg_color = Color(0.7961819, 0.4239329, 0.87381214, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.06784682, 0.41159675, 0.35426176, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_v7vqd"]
+load_path = "res://.godot/imported/cangareijo.png-ff5acdf4076deb4dcd090b8b223daa78.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5qws0"]
+load_path = "res://.godot/imported/toyo.png-e6d76284d9c3b80437f744e2ab993997.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2i4oh"]
+load_path = "res://.godot/imported/raya.png-675d7f3b6fd472b104b151f6344cd24b.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_jyo5u"]
+load_path = "res://.godot/imported/chita.png-f0be706528131025a78a47d64a72dd5a.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hjinu"]
+load_path = "res://.godot/imported/pez demoño.png-3fd93b06efb810409eff813fca2880b4.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ocggw"]
+load_path = "res://.godot/imported/pez globo.png-ab0fd1d052f8f4b438cc13d811c4aba9.ctex"
+
+[node name="PanelContainer" type="PanelContainer" unique_id=954639137]
+propagate_maximum_size = false
+offset_right = 1152.0
+offset_bottom = 90.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_daagr")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=2070999336]
+layout_mode = 2
+scroll_horizontal_custom_step = 0.0
+vertical_scroll_mode = 0
+scroll_horizontal_by_default = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer" unique_id=730763031]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 6
+theme_override_constants/separation = 56
+alignment = 1
+
+[node name="anchoveta" type="TextureButton" parent="ScrollContainer/HBoxContainer" unique_id=1234116083]
+z_as_relative = false
+custom_minimum_size = Vector2(-1, 0)
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 2
+texture_normal = SubResource("CompressedTexture2D_l16mr")
+texture_disabled = ExtResource("1_y2od7")
+stretch_mode = 5
+
+[node name="BGColor" type="Panel" parent="ScrollContainer/HBoxContainer/anchoveta" unique_id=2068455544]
+self_modulate = Color(1, 1, 1, 0.2)
+show_behind_parent = true
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="cangrejo" type="TextureButton" parent="ScrollContainer/HBoxContainer" unique_id=1667860837]
+z_as_relative = false
+custom_minimum_size = Vector2(-1, 0)
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 2
+texture_normal = SubResource("CompressedTexture2D_v7vqd")
+texture_disabled = ExtResource("1_y2od7")
+stretch_mode = 5
+
+[node name="BGColor" type="Panel" parent="ScrollContainer/HBoxContainer/cangrejo" unique_id=1174323326]
+self_modulate = Color(1, 1, 1, 0.2)
+show_behind_parent = true
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="tiburón toyo" type="TextureButton" parent="ScrollContainer/HBoxContainer" unique_id=621719008]
+z_as_relative = false
+custom_minimum_size = Vector2(-1, 0)
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 2
+texture_normal = SubResource("CompressedTexture2D_5qws0")
+texture_disabled = ExtResource("1_y2od7")
+stretch_mode = 5
+
+[node name="BGColor" type="Panel" parent="ScrollContainer/HBoxContainer/tiburón toyo" unique_id=665557713]
+self_modulate = Color(1, 1, 1, 0.2)
+show_behind_parent = true
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="mantarraya" type="TextureButton" parent="ScrollContainer/HBoxContainer" unique_id=1406282672]
+z_as_relative = false
+custom_minimum_size = Vector2(-1, 0)
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 2
+texture_normal = SubResource("CompressedTexture2D_2i4oh")
+texture_disabled = ExtResource("1_y2od7")
+stretch_mode = 5
+
+[node name="BGColor" type="Panel" parent="ScrollContainer/HBoxContainer/mantarraya" unique_id=430759049]
+self_modulate = Color(1, 1, 1, 0.2)
+show_behind_parent = true
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="chita" type="TextureButton" parent="ScrollContainer/HBoxContainer" unique_id=869847711]
+z_as_relative = false
+custom_minimum_size = Vector2(-1, 0)
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 2
+texture_normal = SubResource("CompressedTexture2D_jyo5u")
+texture_disabled = ExtResource("1_y2od7")
+stretch_mode = 5
+
+[node name="BGColor" type="Panel" parent="ScrollContainer/HBoxContainer/chita" unique_id=533713156]
+self_modulate = Color(1, 1, 1, 0.2)
+show_behind_parent = true
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="pez diablo" type="TextureButton" parent="ScrollContainer/HBoxContainer" unique_id=783590607]
+z_as_relative = false
+custom_minimum_size = Vector2(-1, 0)
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 2
+texture_normal = SubResource("CompressedTexture2D_hjinu")
+texture_disabled = ExtResource("1_y2od7")
+stretch_mode = 5
+
+[node name="BGColor" type="Panel" parent="ScrollContainer/HBoxContainer/pez diablo" unique_id=56653352]
+self_modulate = Color(1, 1, 1, 0.2)
+show_behind_parent = true
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="pez globo" type="TextureButton" parent="ScrollContainer/HBoxContainer" unique_id=751874611]
+z_as_relative = false
+custom_minimum_size = Vector2(-1, 0)
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 2
+texture_normal = SubResource("CompressedTexture2D_ocggw")
+texture_disabled = ExtResource("1_y2od7")
+stretch_mode = 5
+
+[node name="BGColor" type="Panel" parent="ScrollContainer/HBoxContainer/pez globo" unique_id=130346412]
+self_modulate = Color(1, 1, 1, 0.2)
+show_behind_parent = true
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="pejelagarto" type="TextureButton" parent="ScrollContainer/HBoxContainer" unique_id=338625501]
+z_as_relative = false
+custom_minimum_size = Vector2(-1, 0)
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 2
+texture_normal = ExtResource("2_rdqms")
+texture_disabled = ExtResource("1_y2od7")
+stretch_mode = 5
+
+[node name="BGColor" type="Panel" parent="ScrollContainer/HBoxContainer/pejelagarto" unique_id=1698787625]
+self_modulate = Color(1, 1, 1, 0.2)
+show_behind_parent = true
+custom_maximum_size = Vector2(75, 75)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")

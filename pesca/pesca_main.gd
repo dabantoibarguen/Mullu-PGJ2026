@@ -23,6 +23,7 @@ var pescados = 0:
 
 var fish_name = "anchoveta"
 var fish_size_percentage = 0
+var fish_size
 var puntos
 var max_catch = 6
 
@@ -91,7 +92,11 @@ func rand_fish():
 		fish_pic.self_modulate = Color(1, 1, 1, 1)
 	var size_float = float(fish_size_percentage)/100
 	
+	# "nombre": [[profundidad(es)], [temperatura(s)], tamaño min, tamaño max,
+	#             dificultad, [hora], punto min, punto max, capturado?]
+	
 	puntos = lerp(fish_data[6], fish_data[7], size_float)
+	fish_size = lerp(fish_data[2], fish_data[3], size_float)
 	
 	var diff_r = difficulty_ranges[fish_data[4]]
 	var x = lerp(diff_r[0], diff_r[1], size_float)
@@ -140,8 +145,19 @@ func end_fishing(score):
 		max_catch -= 1
 		var fish_data = Global.fish_dictionary[fish_name]
 		if !fish_data[-1]:
+			# [0] Desc, [1] Smallest Caught, [2] Biggest Caught, [3] Total Caught, [4]Rarity , [5] Jarra png]
+			Global.encycPescados[fish_name][1] = fish_size
+			Global.encycPescados[fish_name][2] = fish_size
+			Global.encycPescados[fish_name][3] = 1
 			fish_pic.self_modulate = Color(1, 1, 1, 1)
 			fish_data[-1] = true
+		else:
+			Global.encycPescados[fish_name][3] += 1
+			if fish_size < Global.encycPescados[fish_name][1]:
+				Global.encycPescados[fish_name][1] = fish_size
+			if fish_size > Global.encycPescados[fish_name][2]:
+				Global.encycPescados[fish_name][2] = fish_size
+		print(Global.encycPescados[fish_name])
 		fish_pic.scale = Vector2(1.25, 1.25)
 		pescados += int(round(puntos)) # Dependiendo del pescado, asi funca??
 		if (Global.blessings.get("Pico").get("enabled")==true):

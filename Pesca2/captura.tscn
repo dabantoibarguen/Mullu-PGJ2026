@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bb6ggp0bs48tq"]
+
+[ext_resource type="Texture2D" uid="uid://cqppur58rj43w" path="res://Pesca2/assets/PCCaptura.png" id="1_lvy4y"]
+[ext_resource type="Script" uid="uid://xegcmi7mdsvs" path="res://Pesca2/captura.gd" id="1_pe2xd"]
+[ext_resource type="Texture2D" uid="uid://nika8jnbrubj" path="res://Pesca2/assets/anchoveta.png" id="2_wixur"]
+[ext_resource type="Curve2D" uid="uid://c8veh71iq3vbd" path="res://Pesca2/patterns/base_vert.tres" id="3_5qipi"]
+[ext_resource type="Curve2D" uid="uid://xes2fh0elpuw" path="res://Pesca2/patterns/base_hori.tres" id="3_o4iyf"]
+
+[node name="Pesca2" type="Node2D" unique_id=359413468]
+script = ExtResource("1_pe2xd")
+patterns = Array[Curve2D]([ExtResource("3_5qipi"), ExtResource("3_o4iyf")])
+
+[node name="PcCaptura" type="TextureRect" parent="." unique_id=189509379]
+offset_left = 271.0001
+offset_top = 40.0
+offset_right = 1011.0001
+offset_bottom = 780.0
+scale = Vector2(0.7344594, 0.7324325)
+texture = ExtResource("1_lvy4y")
+
+[node name="Path2DCaptura" type="Path2D" parent="." unique_id=493404999]
+curve = ExtResource("3_o4iyf")
+
+[node name="PathFollowCaptura" type="PathFollow2D" parent="Path2DCaptura" unique_id=859587803]
+position = Vector2(301, 300)
+rotation = 0.018830165
+
+[node name="Pecaito" type="TextureRect" parent="Path2DCaptura/PathFollowCaptura" unique_id=430764008]
+offset_left = 130.63348
+offset_top = 157.47664
+offset_right = 430.63348
+offset_bottom = 457.47662
+rotation = -3.1398418
+texture = ExtResource("2_wixur")
+expand_mode = 1
+stretch_mode = 4
+flip_v = true

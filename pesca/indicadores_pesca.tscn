@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b5dw5n1b5lr3a"]
 
-[ext_resource type="Texture2D" uid="uid://c84fje55h6q2d" path="res://pesca/assets/whirlpool.png" id="1_0m3hy"]
+[ext_resource type="Texture2D" uid="uid://c84fje55h6q2d" path="res://Pesca2/assets/whirlpool.png" id="1_0m3hy"]
 [ext_resource type="Script" uid="uid://cl10akojqovau" path="res://pesca/indicadores_pesca.gd" id="1_l788x"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_l788x"]

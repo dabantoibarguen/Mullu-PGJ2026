@@ -17,7 +17,7 @@ var total_mullu = 0
 	
 var fish_dictionary = {
 	# "nombre": [[profundidad(es)], [temperatura(s)], tamaño min, tamaño max,
-	#             dificultad, [hora], punto min, punto max capturado?]
+	#             dificultad, [hora], punto min, punto max, capturado?]
 	"anchoveta": [["Mar Bajo", "Mar Medio"], ["Frio", "Temperado"], 12, 20,
 					0, ["Mañana"], 10, 30, false],
 
@@ -121,4 +121,40 @@ var blessings = {
 		"enabled" : false,
 		"cost" : 3
 	}
+}
+
+
+var bolsasPasadas = [
+	# Index +1 = Dia obtenido. Contenido de bolsa creado en navegacion > bolsa.gd
+	
+	
+]
+
+var encycPescados = {
+	# "nombre": [ Desc, Smallest Caught, Biggest Caught, Total Caught, Rarity , Jarra png]
+	# fish_dictionary[name][0] -> Profundidad(es)
+	# fish_dictionary[name][1] -> Temperatura(s)
+	# fish_dictionary[name][5] -> hora(s)
+	# Rarity determines qty needed to unlock more info
+	
+	"anchoveta": ["La [b][u]anchoveta[/u][/b] es el pescado más común.", 
+	"?", "?", 10, 1, "res://Pesca2/assets/anchoveta.png"],
+
+	"cangrejo": ["El [b][u]cangrejo[/u][/b] es adorable pero peligroso.", 
+	"?", "?", 0, 1, "res://Pesca2/assets/cangareijo.png"],
+
+	"tiburón toyo": ["Que no te muerda el [b][u]toyo[/u][/b]", 
+	"?", "?", 0, 1, "res://Pesca2/assets/toyo.png"],
+
+	"mantarraya": ["Se raya la [b][u]mantarraya[/u][/b]", 
+	"?", "?", 0, 1, "res://Pesca2/assets/raya.png"],
+
+	"chita": ["[b][u]Chita[/u][/b]",
+	"?", "?", 0, 1, "res://Pesca2/assets/chita.png"],
+
+	"pez diablo": ["El diablazo [b][u]pez diablo[/u][/b]", 
+	"?", "?", 0, 1, "res://Pesca2/assets/pez demoño.png"],
+
+	"pez globo": ["Que no te pinche el [b][u]pez globo[/u][/b]", 
+	"?", "?", 0, 1, "res://Pesca2/assets/pez globo.png"],
 }

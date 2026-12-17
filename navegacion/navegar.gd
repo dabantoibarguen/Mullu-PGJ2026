@@ -2,6 +2,8 @@ extends TileMapLayer
 
 var pesca_game = preload("res://pesca/pesca_main.tscn")
 var buceo_game = preload("res://buceo/buceo.tscn")
+var bolsa_overlay = preload("res://navegacion/bolsa/bolsa.tscn")
+var encyc_overlay = preload("res://Global/encyc.tscn")
 var confirm_popup = preload("res://navegacion/confirm.tscn")
 
 @onready var boat = %barco
@@ -137,21 +139,20 @@ func _unhandled_input(ev: InputEvent) -> void:
 						moving = false
 						path_to_target = [] 
 						update_temperatura()
+						navegar()
 						if Global.tutorial:
 							check_tutorial()
 						else:
 							if(nav.energy <=0):
 								end_navigation()
-								
+						 
 					elif dist > nav.energy:
 						boat.label.text = "Energia insuficiente"
 					else:
 						boat.label.text = "Invalido"
-	elif ev is InputEventKey and ev.is_pressed():
+	elif ev is InputEventKey and ev.is_pressed() and !moving:
 		if ev.keycode == KEY_1:
 			navegar()
-			var navigationButton = navMenu.navBtn
-			navigationButton.button_pressed = !(navigationButton.button_pressed)
 		if ev.keycode == KEY_2:
 			nav.menu_psc()
 			var pescaButton = navMenu.pescaBtn
@@ -164,8 +165,14 @@ func _unhandled_input(ev: InputEvent) -> void:
 			display_summary()
 		if ev.keycode == KEY_TAB:
 			display_controls()
-		if ev.keycode == KEY_Q:
-			Quests.randomize_quests()
+		if ev.keycode == KEY_E:
+			var encyc = encyc_overlay.instantiate()
+			pause_nav()
+			encyc.connect("menu_closed", resume_nav)
+			nav.add_sibling(encyc) # Why not sibling? Figure out
+			
+
+
 
 func end_navigation():
 	move_action = false
@@ -289,10 +296,13 @@ func navegar():
 	if oldTracer:
 		remove_child(oldTracer)
 	unhovered_cell = hovered_cell
+	var navigationButton = navMenu.navBtn
 	if move_action or (Global.tutorial and Global.tutorial_index < 3):
+		navigationButton.button_pressed = true
 		navMenu.pescaBtn.disabled = true
 		navMenu.buceoBtn.disabled = true
 	else:
+		navigationButton.button_pressed = false
 		navMenu.pescaBtn.disabled = false
 		navMenu.buceoBtn.disabled = false
 		
@@ -311,7 +321,7 @@ func pescar():
 	# pesca.fish_name = fish_info[0]
 	# pesca.fish_size_percentage = fish_info[1]
 	pesca.connect("resultado_pesca", add_fish)
-	nav.add_sibling(pesca)
+	nav.add_sibling(pesca) # Why not child? Figure out
 	check_tutorial()
 
 func bucear(mullu_list):

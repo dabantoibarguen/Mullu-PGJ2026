@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://0o5t78kf2epd" path="res://navegacion/nav_menu.gd" id="1_0lkfs"]
 [ext_resource type="Shader" uid="uid://iycku3vvv3ek" path="res://navegacion/black_border.gdshader" id="1_xufwd"]
 [ext_resource type="Texture2D" uid="uid://h34jgkfrjubu" path="res://navegacion/assets/temp.webp" id="2_8mrxu"]
-[ext_resource type="Texture2D" uid="uid://dbmudtnwc0221" path="res://navegacion/assets/couter peces.png" id="3_asrx5"]
-[ext_resource type="Texture2D" uid="uid://d4cnojpspey6d" path="res://navegacion/assets/counter mullus.png" id="4_0lkfs"]
-[ext_resource type="Texture2D" uid="uid://bgbtrfyjhwdnk" path="res://navegacion/assets/counter energia ese no.png" id="7_l84c0"]
+[ext_resource type="Texture2D" uid="uid://4to5p88n32du" path="res://navegacion/assets/couter peces V2.png" id="3_0lkfs"]
+[ext_resource type="Texture2D" uid="uid://mxmhv5tdjy8n" path="res://navegacion/assets/counter mullus V2.png" id="4_0lkfs"]
+[ext_resource type="Texture2D" uid="uid://dhqun7hpbpcp2" path="res://navegacion/assets/counter energia V2.png" id="5_0lkfs"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_in4ql"]
 content_margin_left = 8.0
@@ -133,13 +133,13 @@ offset_left = 323.63635
 offset_top = 5.4545455
 offset_right = 478.63635
 offset_bottom = 55.454544
-texture = ExtResource("3_asrx5")
+texture = ExtResource("3_0lkfs")
 
 [node name="PescaoL" type="Label" parent="." unique_id=126054377]
 custom_minimum_size = Vector2(30, 0)
-offset_left = 399.09085
+offset_left = 387.27264
 offset_top = 8.454541
-offset_right = 442.66934
+offset_right = 430.85114
 offset_bottom = 36.465363
 rotation = -5.5997105e-05
 scale = Vector2(1.688129, 1.4749321)
@@ -160,9 +160,9 @@ offset_bottom = 54.545456
 texture = ExtResource("4_0lkfs")
 
 [node name="MulluL" type="Label" parent="." unique_id=875346452]
-offset_left = 596.3637
-offset_top = 7.2727275
-offset_right = 629.3637
+offset_left = 589.09094
+offset_top = 7.272728
+offset_right = 622.09094
 offset_bottom = 35.272736
 rotation = -5.5997105e-05
 scale = Vector2(1.688129, 1.4749321)
@@ -179,15 +179,15 @@ offset_left = 152.7273
 offset_top = 5.4545455
 offset_right = 282.72726
 offset_bottom = 55.454544
-texture = ExtResource("7_l84c0")
+texture = ExtResource("5_0lkfs")
 expand_mode = 1
 
 [node name="EnergyL" type="Label" parent="." unique_id=487684872]
 z_index = 2
 custom_minimum_size = Vector2(35, 0)
-offset_left = 208.18182
+offset_left = 200.90912
 offset_top = 8.0
-offset_right = 243.18187
+offset_right = 235.90916
 offset_bottom = 36.000004
 rotation = -0.00016798022
 scale = Vector2(1.6881286, 1.4749321)

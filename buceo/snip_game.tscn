@@ -4,8 +4,8 @@
 [ext_resource type="Script" uid="uid://cvibh4betkyej" path="res://buceo/snip_snap.gd" id="1_ikwup"]
 [ext_resource type="Texture2D" uid="uid://c0wtqy5ilbj1r" path="res://buceo/assets/hand.webp" id="1_yfp2p"]
 [ext_resource type="Texture2D" uid="uid://i5sba231ejdd" path="res://buceo/assets/spondulus princeps.png" id="5_hmh62"]
-[ext_resource type="AudioStream" uid="uid://5abegv86k44f" path="res://pesca/assets/BADer.mp3" id="6_uivri"]
-[ext_resource type="AudioStream" uid="uid://dcs53n85r1565" path="res://pesca/assets/GOOD .mp3" id="7_quta0"]
+[ext_resource type="AudioStream" uid="uid://5abegv86k44f" path="res://Pesca2/assets/BADer.mp3" id="6_uivri"]
+[ext_resource type="AudioStream" uid="uid://dcs53n85r1565" path="res://Pesca2/assets/GOOD .mp3" id="7_quta0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ikwup"]
 bg_color = Color(0.6, 0.6, 0.6, 0.5647059)

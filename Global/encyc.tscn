@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://bl4pejafgfuxg"]
+
+[ext_resource type="Script" uid="uid://dv18jnliiv6w4" path="res://Global/encyc.gd" id="1_ufgg0"]
+[ext_resource type="PackedScene" uid="uid://c6kyic2kheqou" path="res://navegacion/bolsa/fish_selector.tscn" id="2_5r2op"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_id21n"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="Bolsa" type="CanvasLayer" unique_id=467422429]
+process_mode = 3
+layer = 6
+script = ExtResource("1_ufgg0")
+
+[node name="Panel" type="Panel" parent="." unique_id=241362020]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_id21n")
+
+[node name="Selector" parent="." unique_id=954639137 instance=ExtResource("2_5r2op")]
+
+[node name="Jarra" type="TextureRect" parent="." unique_id=1800732057]
+offset_left = 21.0
+offset_top = 117.0
+offset_right = 521.0
+offset_bottom = 616.0
+
+[node name="Description" type="RichTextLabel" parent="." unique_id=2128200590]
+offset_left = 544.0
+offset_top = 117.0
+offset_right = 1128.0
+offset_bottom = 320.0
+bbcode_enabled = true
+text = "Descripción"
+
+[node name="Info" type="RichTextLabel" parent="." unique_id=971904658]
+offset_left = 544.0
+offset_top = 320.0
+offset_right = 1128.0
+offset_bottom = 480.0
+bbcode_enabled = true
+text = "Tamaños capturados"
+
+[node name="Params" type="RichTextLabel" parent="." unique_id=341017485]
+offset_left = 544.0
+offset_top = 480.0
+offset_right = 912.0
+offset_bottom = 627.0
+bbcode_enabled = true
+text = "Cómo encontrarlos"
+
+[node name="Close" type="Button" parent="." unique_id=1519144378]
+z_index = 1
+offset_left = 1064.0
+offset_top = 8.0
+offset_right = 1136.0
+offset_bottom = 83.0
+theme_override_font_sizes/font_size = 48
+text = "X"
+autowrap_mode = 2
+
+[connection signal="pressed" from="Close" to="." method="close"]
