@@ -139,13 +139,13 @@ var encycPescados = {
 	
 	"anchoveta": ["Históricamente, la [b][u]anchoveta[/u][/b] ha sido el pez más abundante de las costas peruanas desde tiempos de Caral, siendo la base de todo el ecosistema costero peruano. Este pequeño pez plateado viaja en millones y representa el motor económico y alimenticio del Imperio Chimú. Sin este recurso, la gran metrópoli de Chan Chan no podría sostener a su población ni su poderío comercial. 
 ", 
-	"?", "?", 10, 1, "res://Pesca2/assets/anchoveta.png"],
+	"?", "?", 0, 1, "res://Pesca2/assets/anchoveta.png"],
 
 	"cangrejo": ["El [b][u]cangrejo[/u][/b] es adorable pero peligroso.", 
-	"?", "?", 10, 1, "res://Pesca2/assets/cangareijo.png"],
+	"?", "?", 0, 1, "res://Pesca2/assets/cangareijo.png"],
 
 	"tiburón toyo": ["Que no te muerda el [b][u]toyo[/u][/b]", 
-	"?", "?", 10, 1, "res://Pesca2/assets/toyo.png"],
+	"?", "?", 0, 1, "res://Pesca2/assets/toyo.png"],
 
 	"mantarraya": ["Se raya la [b][u]mantarraya[/u][/b]", 
 	"?", "?", 0, 1, "res://Pesca2/assets/raya.png"],

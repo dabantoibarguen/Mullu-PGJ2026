@@ -12,6 +12,14 @@ extends Node2D
 @onready var bgm = $BGM_Nav
 @onready var sfx = $Sea_Effects
 
+
+var bolsa = {
+	# nombre de pescado: [ 
+	# [tamaño, puntos] , [tamaño, puntos] , [tamaño, puntos] 
+	# ]
+}
+
+
 var pescado = 0:
 	set(p):
 		pescado = p

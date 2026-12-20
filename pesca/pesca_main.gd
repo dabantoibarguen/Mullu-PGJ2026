@@ -1,6 +1,7 @@
 extends CanvasLayer
 
 var indicador_pesca = preload("res://pesca/indicadores_pesca.tscn")
+
 @onready var fish_area = %FishingArea
 @onready var anzuelo = %Anzuelo
 @onready var blur = $AaronBlur
@@ -151,13 +152,14 @@ func end_fishing(score):
 			Global.encycPescados[fish_name][3] = 1
 			fish_pic.self_modulate = Color(1, 1, 1, 1)
 			fish_data[-1] = true
+			nav.bolsa[fish_name] = [[fish_size, puntos]] # First item in the list
 		else:
 			Global.encycPescados[fish_name][3] += 1
 			if fish_size < Global.encycPescados[fish_name][1]:
 				Global.encycPescados[fish_name][1] = fish_size
 			if fish_size > Global.encycPescados[fish_name][2]:
 				Global.encycPescados[fish_name][2] = fish_size
-		print(Global.encycPescados[fish_name])
+			nav.bolsa[fish_name].append([fish_size, puntos])
 		fish_pic.scale = Vector2(1.25, 1.25)
 		pescados += int(round(puntos)) # Dependiendo del pescado, asi funca??
 		if (Global.blessings.get("Pico").get("enabled")==true):

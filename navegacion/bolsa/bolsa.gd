@@ -40,7 +40,7 @@ func populate(bolsa):
 			var pez = pez_en_bolsa.instantiate()
 			pez.set_meta("type", key)
 			pez.texture = load(img)
-			pez.get_child(0).text = str(data[0]) + " cm\n" + str(data[1]) + " puntos"
+			pez.get_child(0).text = str(data[0]) + " cm\n" + str(data[1]) + " pts"
 			container.add_child(pez)
 
 	

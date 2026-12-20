@@ -8,12 +8,6 @@ var quest_menu = preload("res://Global/quest_menu.tscn")
 var confirm_popup = preload("res://navegacion/confirm.tscn")
 
 
-var bolsa = {
-	# nombre de pescado: [ 
-	# [tamaño, puntos] , [tamaño, puntos] , [tamaño, puntos] 
-	# ]
-}
-
 @onready var boat = %barco
 @onready var fog = %SmokeOnTheWater
 @onready var nav = get_parent()
@@ -183,7 +177,7 @@ func _unhandled_input(ev: InputEvent) -> void:
 			pause_nav()
 			bolsa_ov.connect("menu_closed", resume_nav)
 			nav.add_sibling(bolsa_ov) # Why not sibling? Figure out
-			bolsa_ov.populate(bolsa)
+			bolsa_ov.populate(nav.bolsa)
 		if ev.keycode == KEY_Q:
 			var q_menu = quest_menu.instantiate()
 			pause_nav()
