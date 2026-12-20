@@ -22,12 +22,17 @@ Quests="*uid://kcdnnlcvpo6e"
 
 [display]
 
+window/size/mode=2
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
 [dotnet]
 
 project/assembly_name="Mullu - PGJ 2026"
+
+[gui]
+
+theme/custom_font="uid://buwk8xliofg61"
 
 [input]
 

@@ -1,3 +1,272 @@
 [gd_scene format=3 uid="uid://bdm2u41yjqibq"]
 
+[ext_resource type="Script" uid="uid://0vfilm36cp4b" path="res://Global/quest_menu.gd" id="1_a5fol"]
+[ext_resource type="Texture2D" uid="uid://bkksrmwu1ag65" path="res://buceo/assets/spondulus calcifer.png" id="1_b6mbx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a5fol"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlynv"]
+content_margin_left = 20.0
+content_margin_top = 5.0
+content_margin_right = 20.0
+content_margin_bottom = 5.0
+bg_color = Color(0.27058825, 0.27058825, 0.27058825, 0.83137256)
+expand_margin_bottom = 15.0
+
 [node name="CanvasLayer" type="CanvasLayer" unique_id=557560838]
+process_mode = 3
+layer = 5
+script = ExtResource("1_a5fol")
+
+[node name="Panel" type="Panel" parent="." unique_id=1460625323]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_a5fol")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=212675696]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 85.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+follow_focus = true
+
+[node name="Main Container" type="VBoxContainer" parent="ScrollContainer" unique_id=354849784]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_horizontal = 6
+theme_override_constants/separation = 40
+
+[node name="Quest" type="PanelContainer" parent="ScrollContainer/Main Container" unique_id=1459760715]
+custom_minimum_size = Vector2(860, 80)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContainer/Main Container/Quest" unique_id=1848249801]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer/Main Container/Quest/VBox" unique_id=2013278781]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="ScrollContainer/Main Container/Quest/VBox/HBoxContainer" unique_id=741740383]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+texture = ExtResource("1_b6mbx")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="ScrollContainer/Main Container/Quest/VBox/HBoxContainer" unique_id=169051457]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 28
+text = "Quest 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon2" type="TextureRect" parent="ScrollContainer/Main Container/Quest/VBox/HBoxContainer" unique_id=247801398]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+texture = ExtResource("1_b6mbx")
+expand_mode = 1
+
+[node name="Progress" type="ProgressBar" parent="ScrollContainer/Main Container/Quest/VBox" unique_id=1837982077]
+layout_mode = 2
+size_flags_vertical = 4
+offset_transform_position = Vector2(0, 15)
+mouse_filter = 1
+
+[node name="Desc" type="RichTextLabel" parent="ScrollContainer/Main Container/Quest/VBox" unique_id=769702004]
+visible = false
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 1
+text = "Mama mia"
+fit_content = true
+scroll_active = false
+
+[node name="Quest2" type="PanelContainer" parent="ScrollContainer/Main Container" unique_id=1442761402]
+custom_minimum_size = Vector2(860, 80)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContainer/Main Container/Quest2" unique_id=1546099722]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer/Main Container/Quest2/VBox" unique_id=1371096482]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="ScrollContainer/Main Container/Quest2/VBox/HBoxContainer" unique_id=964423910]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+texture = ExtResource("1_b6mbx")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="ScrollContainer/Main Container/Quest2/VBox/HBoxContainer" unique_id=2052057095]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 28
+text = "Quest 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon2" type="TextureRect" parent="ScrollContainer/Main Container/Quest2/VBox/HBoxContainer" unique_id=716743297]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+texture = ExtResource("1_b6mbx")
+expand_mode = 1
+
+[node name="Progress" type="ProgressBar" parent="ScrollContainer/Main Container/Quest2/VBox" unique_id=1565333455]
+layout_mode = 2
+size_flags_vertical = 4
+offset_transform_position = Vector2(0, 15)
+mouse_filter = 1
+
+[node name="Desc" type="RichTextLabel" parent="ScrollContainer/Main Container/Quest2/VBox" unique_id=952479544]
+visible = false
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 1
+text = "Mama mia"
+fit_content = true
+scroll_active = false
+
+[node name="Quest3" type="PanelContainer" parent="ScrollContainer/Main Container" unique_id=510720546]
+custom_minimum_size = Vector2(860, 80)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContainer/Main Container/Quest3" unique_id=1408168917]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer/Main Container/Quest3/VBox" unique_id=1954168262]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="ScrollContainer/Main Container/Quest3/VBox/HBoxContainer" unique_id=1333734427]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+texture = ExtResource("1_b6mbx")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="ScrollContainer/Main Container/Quest3/VBox/HBoxContainer" unique_id=1780061330]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 28
+text = "Quest 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon2" type="TextureRect" parent="ScrollContainer/Main Container/Quest3/VBox/HBoxContainer" unique_id=1552295114]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+texture = ExtResource("1_b6mbx")
+expand_mode = 1
+
+[node name="Progress" type="ProgressBar" parent="ScrollContainer/Main Container/Quest3/VBox" unique_id=517111740]
+layout_mode = 2
+size_flags_vertical = 4
+offset_transform_position = Vector2(0, 15)
+mouse_filter = 1
+
+[node name="Desc" type="RichTextLabel" parent="ScrollContainer/Main Container/Quest3/VBox" unique_id=1972198933]
+visible = false
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 1
+text = "Mama mia"
+fit_content = true
+scroll_active = false
+
+[node name="Quest4" type="PanelContainer" parent="ScrollContainer/Main Container" unique_id=1458265069]
+custom_minimum_size = Vector2(860, 80)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlynv")
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContainer/Main Container/Quest4" unique_id=1524267912]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer/Main Container/Quest4/VBox" unique_id=1052455674]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="ScrollContainer/Main Container/Quest4/VBox/HBoxContainer" unique_id=517065825]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+texture = ExtResource("1_b6mbx")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="ScrollContainer/Main Container/Quest4/VBox/HBoxContainer" unique_id=1444224255]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 28
+text = "Quest 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon2" type="TextureRect" parent="ScrollContainer/Main Container/Quest4/VBox/HBoxContainer" unique_id=173986358]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+texture = ExtResource("1_b6mbx")
+expand_mode = 1
+
+[node name="Progress" type="ProgressBar" parent="ScrollContainer/Main Container/Quest4/VBox" unique_id=1405829770]
+layout_mode = 2
+size_flags_vertical = 4
+offset_transform_position = Vector2(0, 15)
+mouse_filter = 1
+
+[node name="Desc" type="RichTextLabel" parent="ScrollContainer/Main Container/Quest4/VBox" unique_id=1230972686]
+visible = false
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 1
+text = "Mama mia"
+fit_content = true
+scroll_active = false
+
+[node name="Label" type="Label" parent="." unique_id=894770505]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 24.0
+offset_bottom = 69.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 32
+text = "Misiones"
+horizontal_alignment = 1
+
+[connection signal="mouse_entered" from="ScrollContainer/Main Container/Quest" to="." method="showDesc" binds= [NodePath("ScrollContainer/Main Container/Quest/VBox/Desc")]]
+[connection signal="mouse_exited" from="ScrollContainer/Main Container/Quest" to="." method="hideDesc" binds= [NodePath("ScrollContainer/Main Container/Quest/VBox/Desc")]]
+[connection signal="mouse_entered" from="ScrollContainer/Main Container/Quest2" to="." method="showDesc" binds= [NodePath("ScrollContainer/Main Container/Quest2/VBox/Desc")]]
+[connection signal="mouse_exited" from="ScrollContainer/Main Container/Quest2" to="." method="hideDesc" binds= [NodePath("ScrollContainer/Main Container/Quest2/VBox/Desc")]]
+[connection signal="mouse_entered" from="ScrollContainer/Main Container/Quest3" to="." method="showDesc" binds= [NodePath("ScrollContainer/Main Container/Quest3/VBox/Desc")]]
+[connection signal="mouse_exited" from="ScrollContainer/Main Container/Quest3" to="." method="hideDesc" binds= [NodePath("ScrollContainer/Main Container/Quest3/VBox/Desc")]]
+[connection signal="mouse_entered" from="ScrollContainer/Main Container/Quest4" to="." method="showDesc" binds= [NodePath("ScrollContainer/Main Container/Quest4/VBox/Desc")]]
+[connection signal="mouse_exited" from="ScrollContainer/Main Container/Quest4" to="." method="hideDesc" binds= [NodePath("ScrollContainer/Main Container/Quest4/VBox/Desc")]]

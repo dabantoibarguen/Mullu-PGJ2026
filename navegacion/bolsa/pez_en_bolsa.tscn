@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dfne3ctgh5dug"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_d4uos"]
+load_path = "res://.godot/imported/anchoveta.png-d82cb40e7c9e4152ec5903c0c2421650.ctex"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t10d3"]
+bg_color = Color(0.347367, 0.6036663, 0.95234627, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.8, 0.39607844, 0.8, 1)
+border_blend = true
+
+[node name="Pez" type="TextureRect" unique_id=606262106]
+custom_minimum_size = Vector2(80, 80)
+texture = SubResource("CompressedTexture2D_d4uos")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=111371141]
+layout_mode = 0
+offset_left = 86.0
+offset_right = 144.0
+offset_bottom = 80.0
+theme_override_font_sizes/font_size = 12
+text = "22 cm
+12 puntos"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BG" type="Panel" parent="." unique_id=119780063]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_t10d3")

@@ -25,7 +25,8 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_id21n")
 offset_left = 21.0
 offset_top = 117.0
 offset_right = 521.0
-offset_bottom = 616.0
+offset_bottom = 617.0
+scale = Vector2(0.9997464, 1)
 
 [node name="Description" type="RichTextLabel" parent="." unique_id=2128200590]
 offset_left = 544.0

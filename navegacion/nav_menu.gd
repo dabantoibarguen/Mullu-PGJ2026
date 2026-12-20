@@ -13,6 +13,8 @@ extends CanvasLayer
 
 @onready var tempBall = $Temp
 
+# var max = 48 # hard coded
+
 func _ready() -> void:
 	Quests.new_quests.connect(update_quest_menu)
 	Quests.quest_progressed.connect(update_progress)

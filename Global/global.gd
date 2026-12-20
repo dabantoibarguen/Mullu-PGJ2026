@@ -137,14 +137,15 @@ var encycPescados = {
 	# fish_dictionary[name][5] -> hora(s)
 	# Rarity determines qty needed to unlock more info
 	
-	"anchoveta": ["La [b][u]anchoveta[/u][/b] es el pescado más común.", 
+	"anchoveta": ["Históricamente, la [b][u]anchoveta[/u][/b] ha sido el pez más abundante de las costas peruanas desde tiempos de Caral, siendo la base de todo el ecosistema costero peruano. Este pequeño pez plateado viaja en millones y representa el motor económico y alimenticio del Imperio Chimú. Sin este recurso, la gran metrópoli de Chan Chan no podría sostener a su población ni su poderío comercial. 
+", 
 	"?", "?", 10, 1, "res://Pesca2/assets/anchoveta.png"],
 
 	"cangrejo": ["El [b][u]cangrejo[/u][/b] es adorable pero peligroso.", 
-	"?", "?", 0, 1, "res://Pesca2/assets/cangareijo.png"],
+	"?", "?", 10, 1, "res://Pesca2/assets/cangareijo.png"],
 
 	"tiburón toyo": ["Que no te muerda el [b][u]toyo[/u][/b]", 
-	"?", "?", 0, 1, "res://Pesca2/assets/toyo.png"],
+	"?", "?", 10, 1, "res://Pesca2/assets/toyo.png"],
 
 	"mantarraya": ["Se raya la [b][u]mantarraya[/u][/b]", 
 	"?", "?", 0, 1, "res://Pesca2/assets/raya.png"],

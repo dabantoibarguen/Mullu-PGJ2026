@@ -4,7 +4,15 @@ var pesca_game = preload("res://pesca/pesca_main.tscn")
 var buceo_game = preload("res://buceo/buceo.tscn")
 var bolsa_overlay = preload("res://navegacion/bolsa/bolsa.tscn")
 var encyc_overlay = preload("res://Global/encyc.tscn")
+var quest_menu = preload("res://Global/quest_menu.tscn")
 var confirm_popup = preload("res://navegacion/confirm.tscn")
+
+
+var bolsa = {
+	# nombre de pescado: [ 
+	# [tamaño, puntos] , [tamaño, puntos] , [tamaño, puntos] 
+	# ]
+}
 
 @onready var boat = %barco
 @onready var fog = %SmokeOnTheWater
@@ -170,6 +178,17 @@ func _unhandled_input(ev: InputEvent) -> void:
 			pause_nav()
 			encyc.connect("menu_closed", resume_nav)
 			nav.add_sibling(encyc) # Why not sibling? Figure out
+		if ev.keycode == KEY_B:
+			var bolsa_ov = bolsa_overlay.instantiate()
+			pause_nav()
+			bolsa_ov.connect("menu_closed", resume_nav)
+			nav.add_sibling(bolsa_ov) # Why not sibling? Figure out
+			bolsa_ov.populate(bolsa)
+		if ev.keycode == KEY_Q:
+			var q_menu = quest_menu.instantiate()
+			pause_nav()
+			q_menu.connect("menu_closed", resume_nav)
+			nav.add_sibling(q_menu) # Why not sibling? Figure out
 			
 
 

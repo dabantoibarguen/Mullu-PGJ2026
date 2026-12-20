@@ -8,8 +8,7 @@ extends CanvasLayer
 
 var prevButton # None at first
 
-signal menu_closed(target_scene: String)
-
+signal menu_closed()
 
 func _ready() -> void:
 	var buttons = selectionBar.get_children()
